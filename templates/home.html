@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claims Cloud Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>AI-Powered Insurance Claims</h1>
+            <p>Modern claims submission with OCR, fraud review, and fast decision support.</p>
+            <nav>
+                <a href="/home">Home</a>
+                <a href="/dashboard">Dashboard</a>
+                <a href="/logout">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container layout">
+        <section class="card">
+            <h2>New Claim Submission</h2>
+            <form action="/submit_claim" method="post">
+                <label>Claimant Name</label>
+                <input type="text" name="claimant_name" required>
+
+                <label>Policy Number</label>
+                <input type="text" name="policy_number" required>
+
+                <label>Incident Type</label>
+                <select name="incident_type">
+                    <option>Accident</option>
+                    <option>Medical</option>
+                    <option>Property</option>
+                    <option>Fraud Review</option>
+                </select>
+
+                <label>Claim Amount</label>
+                <input type="number" name="claim_amount" min="0" required>
+
+                <label>Description</label>
+                <textarea name="description" rows="3" required></textarea>
+
+                <button type="submit">Submit Claim</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Platform Features</h2>
+            <ul>
+                <li>OCR document verification</li>
+                <li>AI fraud scoring</li>
+                <li>Risk-based queueing</li>
+                <li>Real-time dashboard</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

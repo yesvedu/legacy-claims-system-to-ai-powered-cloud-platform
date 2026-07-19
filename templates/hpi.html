@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claims Cloud Platform</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>AI-Powered Insurance Claims</h1>
+      <p>Simple cloud-style claims portal demo</p>
+      <nav class="top-nav">
+        <a href="../index.html">Login</a>
+        <a href="home.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="homeArea">
+      <h2>New Claim Submission</h2>
+      <form id="claimForm">
+        <label>Claimant Name</label>
+        <input type="text" id="claimantName" required />
+        <label>Policy Number</label>
+        <input type="text" id="policyNumber" required />
+        <label>Incident Type</label>
+        <select id="incidentType">
+          <option>Accident</option>
+          <option>Medical</option>
+          <option>Property</option>
+        </select>
+        <label>Claim Amount</label>
+        <input type="number" id="claimAmount" min="0" required />
+        <label>Description</label>
+        <textarea id="description" rows="3" required></textarea>
+        <button type="submit">Submit Claim</button>
+      </form>
+      <p id="claimMessage" class="message"></p>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>
